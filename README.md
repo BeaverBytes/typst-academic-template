@@ -227,6 +227,12 @@ Grundlegende Layout-Einstellungen befinden sich im Kopf von `template.typ`:
 #let body-size = 11pt
 #let caption-size = 10pt
 ```
+> **Hinweis zu Arial:** Arial ist eine proprietäre Schrift und wird von Typst nicht
+> mitgeliefert. Lokal funktioniert sie nur, wenn sie im System installiert ist
+> (unter Linux meist nicht). In der Web-App auf typst.app muss die Schriftdatei
+> (z. B. `arial.ttf`) einmalig ins Projekt hochgeladen werden — Typst erkennt sie
+> dann automatisch. Wer das vermeiden will, setzt `default-font` auf eine von
+> Typst mitgelieferte Schrift, z. B. `"Libertinus Serif"`.
 
 Häufig sinnvolle Änderungen:
 - **Schriftart**: `default-font` (z. B. `"Times New Roman"`, `"Latin Modern Roman"`)
