@@ -1,3 +1,11 @@
+
+> [!IMPORTANT]
+> **This project has been archived and is no longer actively maintained.**
+>
+> Development continues in the successor project:
+> **[Academic Template](https://github.com/BeaverBytes/academic-template)**.
+>
+> Please use the new repository for future projects, updates, documentation, and support.
 # Typst Academic Template
 
 Eine schlanke, sofort einsatzbereite [Typst](https://typst.app)-Vorlage für wissenschaftliche Arbeiten an Hochschulen — Hausarbeiten, Seminararbeiten, Bachelor- und Masterarbeiten. Mit Deckblatt, automatischen Verzeichnissen, BibTeX-Zitation und Anhangsverwaltung.
